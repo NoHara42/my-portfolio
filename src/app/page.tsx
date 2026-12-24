@@ -64,12 +64,13 @@ export default function HomePage() {
                 wrapperClassName: "text-white text-xl lg:text-2xl",
                 loop: true,
                 strings: [
-                  "Digital Generalist",
+                  "AI Ethicist",
                   "Full-Stack Developer",
-                  "Web Designer",
                   "Humanist",
+                  "Impact Entrepreneur",
+                  "AI Engineer",
+                  "Digital Generalist",
                   "Community Builder",
-                  "Translator",
                 ],
               }}
             />
@@ -128,32 +129,6 @@ export default function HomePage() {
                 className="rounded-xl px-4 py-2 text-sm font-normal dark:text-white"
               >
                 <Link href="/about">Get to know me →</Link>
-              </CardItem>
-            </div>
-          </CardBody>
-        </CardContainer>
-        <CardContainer containerClassName="py-4">
-          <CardBody className="group/card relative h-auto  w-auto rounded-xl border border-black/[0.1] bg-gray-50 p-6 dark:border-white/[0.2] dark:bg-primary/5 dark:hover:shadow-2xl dark:hover:shadow-emerald-500/[0.1] sm:w-[30rem]  ">
-            <CardItem
-              translateZ="70"
-              className="text-2xl font-bold text-neutral-600 dark:text-white"
-            >
-              Thoughts
-            </CardItem>
-            <CardItem
-              as="p"
-              translateZ="80"
-              className="text-md mt-2 max-w-sm text-neutral-500 dark:text-neutral-300"
-            >
-              I&apos;ve made a long-form blog to share my human experience.
-            </CardItem>
-            <div className="mt-20 flex items-center justify-between">
-              <CardItem
-                translateZ="50"
-                as="div"
-                className="rounded-xl px-4 py-2 text-sm font-normal dark:text-white"
-              >
-                <Link href="/thoughts">Read my mind →</Link>
               </CardItem>
             </div>
           </CardBody>

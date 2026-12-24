@@ -23,6 +23,7 @@ export const HeroParallax = ({
   const secondRow = products.slice(2, 4);
   const thirdRow = products.slice(4, 6);
   const fourthRow = products.slice(6, 8);
+  const fifthRow = products.slice(8, 10);
   const ref = React.useRef(null);
   const { scrollYProgress } = useScroll({
     target: ref,
@@ -58,7 +59,7 @@ export const HeroParallax = ({
   return (
     <div
       ref={ref}
-      className="h-[320vh] py-40 overflow-hidden antialiased relative flex flex-col self-auto [perspective:1000px] [transform-style:preserve-3d] w-full"
+      className="h-[320vh] md:min-h-[225rem] py-40 overflow-hidden antialiased relative flex flex-col self-auto [perspective:1000px] [transform-style:preserve-3d] w-full"
     >
       <Header />
       <motion.div
@@ -97,8 +98,17 @@ export const HeroParallax = ({
             />
           ))}
         </motion.div>
-        <motion.div className="flex justify-center h-full m-16">
+        <motion.div className="flex justify-center mb-10 flex-row md:mb-20 space-x-5 md:space-x-20">
           {fourthRow.map((product) => (
+            <ProductCard
+              product={product}
+              translate={translateXReverse}
+              key={product.title}
+            />
+          ))}
+        </motion.div>
+        <motion.div className="flex justify-center h-full m-16">
+          {fifthRow.map((product) => (
             <ProductCard
               product={product}
               translate={translateX}

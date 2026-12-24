@@ -12,6 +12,8 @@ const config = {
     ignoreBuildErrors: true,
   },
   images: {
+    // Next only allows 75 by default, the home page uses 100.
+    qualities: [75, 100],
     remotePatterns: [
       {
         protocol: "https",
@@ -22,11 +24,6 @@ const config = {
         hostname: "s3-us-west-2.amazonaws.com",
       },
     ],
-  },
-  eslint: {
-    // Warning: This allows production builds to successfully complete even if
-    // your project has ESLint errors.
-    ignoreDuringBuilds: true,
   },
   /**
    * If you have `experimental: { appDir: true }` set, then you must comment the below `i18n` config

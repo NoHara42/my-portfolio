@@ -45,6 +45,16 @@ export default function ProjectsPage() {
       link: "https://www.valentinmici.com/",
       thumbnail: "/screenshots/val-mici.webp",
     },
+    {
+      title: "Certocrates",
+      link: "https://certocrates.com/",
+      thumbnail: "/screenshots/certocrates.webp",
+    },
+    {
+      title: "Cofinance",
+      link: "https://cofinance.land/",
+      thumbnail: "/screenshots/cofinance.webp",
+    },
   ];
 
   return (

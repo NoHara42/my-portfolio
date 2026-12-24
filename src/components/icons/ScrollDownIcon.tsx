@@ -2,7 +2,7 @@
 
 import clsx from "clsx";
 import { useScroll } from "framer-motion";
-import { type MutableRefObject, useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 function ScrollDownIcon({ className }: { className: string }) {
   const { scrollYProgress } = useScroll();
@@ -14,7 +14,7 @@ function ScrollDownIcon({ className }: { className: string }) {
     setInvertedScrollYProgressValue(1 - scrollYProgress.get() * 5)
   );
 
-  const ref = useRef() as MutableRefObject<HTMLDivElement>;
+  const ref = useRef<HTMLDivElement>(null);
 
   return invertedScrollYProgressValue > 0 ? (
     <div

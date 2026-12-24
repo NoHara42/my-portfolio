@@ -2,7 +2,7 @@
 
 import { Canvas, useFrame } from "@react-three/fiber";
 import { useScroll } from "framer-motion";
-import { type MutableRefObject, useRef } from "react";
+import { useRef } from "react";
 import * as THREE from "three";
 import type { Group } from "three";
 
@@ -12,7 +12,8 @@ function ThreeGreeting({ className }: { className: string }) {
   return (
     <SafeWebGLWrapper>
       <Canvas className={className} camera={{ position: [0, 0, 1] }}>
-        <ambientLight intensity={0.2} />
+        {/* three r155 dropped legacy lights, PI keeps the old brightness */}
+        <ambientLight intensity={0.2 * Math.PI} />
         <Stars />
       </Canvas>
     </SafeWebGLWrapper>
@@ -20,10 +21,11 @@ function ThreeGreeting({ className }: { className: string }) {
 }
 
 function Stars() {
-  const ref = useRef() as MutableRefObject<Group>;
+  const ref = useRef<Group>(null);
   const { scrollYProgress } = useScroll();
 
   useFrame(() => {
+    if (!ref.current) return;
     ref.current.rotation.x = scrollYProgress.get() * 2;
     ref.current.rotation.y = scrollYProgress.get() * 2;
   });
