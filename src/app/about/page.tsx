@@ -44,10 +44,9 @@ export default function AboutPage() {
           could positively impact us all.
         </p>
         <p>
-          Be that as it may, AI is a double-edged sword, and using it
-          consciously is more important than ever. I am currently writing about
-          AI ethics and turning the practical skills I have learned into
-          guidance for policymakers.
+          AI is a double-edged sword, and using it consciously is more important
+          than ever. I am currently writing about AI ethics and turning the
+          practical skills I have learned into guidance for policymakers.
         </p>
         <p>
           I have had the privilege of working with regenerative startups towards
