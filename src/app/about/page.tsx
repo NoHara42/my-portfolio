@@ -29,15 +29,32 @@ export default function AboutPage() {
           (A German word that translates to &apos;world pain&apos;.)
         </p>
         <p>
-          Professionally, I&apos;m a full-stack developer with a B.Sc degree in
-          the digital humanities.
-          <br />I build things minimally with simplicity that make a bold
-          impression.
-          <br />
-          I&apos;m passionate about web development, and building offline
-          as-well-as online communities. I&apos;m currently working a lot with
-          React, NextJS, and SvelteKit. I&apos;m interested in AI, data
-          visualisation, and 3D web-design.
+          Professionally, I&apos;ve been a full-stack developer for more than 6
+          years, with a B.Sc. in the Digital Humanities, a critical field of
+          study. I have been following the research and development of Large
+          Language Models since their academic origins at the intersection of
+          linguistics and computer science.
+        </p>
+        <p>
+          My assumptions about what is possible with AI are being shattered at a
+          greater rate than ever, and I endeavour to keep up to date, despite
+          the structural impossibility of doing so at this stage. Nevertheless,
+          I am able to build at a speed like never before. Despite all nuance,
+          AI is a tool that, if used correctly and with sound critical thinking,
+          could positively impact us all.
+        </p>
+        <p>
+          Be that as it may, AI is a double-edged sword, and using it
+          consciously is more important than ever. I am currently writing about
+          AI ethics and turning the practical skills I have learned into
+          guidance for policymakers.
+        </p>
+        <p>
+          I have had the privilege of working with regenerative startups towards
+          a better future in the impact entrepreneurship community, and am
+          pleased to announce that I am founding not one, but two companies:{" "}
+          <a href="https://certocrates.com/">certocrates.com</a> and{" "}
+          <a href="https://cofinance.land/">cofinance.land</a>.
         </p>
       </motion.section>
       <ContactSection ctaTitle="Let's connect."></ContactSection>
